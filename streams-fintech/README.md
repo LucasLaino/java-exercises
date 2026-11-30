@@ -10,8 +10,9 @@ Functional programming exercises on a small fintech domain.
 
 ## Exercises
 
-| #  | File                                                | Concept    | Status  |
-|----|-----------------------------------------------------|------------|---------|
-| 01 | [Ex01FilterByAmount](week1/Ex01FilterByAmount.java) | Predicate  | Done    |
-| 02 | [Ex02StatementLine](week1/Ex02StatementLine.java)   | Function   | Done    |
-| 03 | Comparator                                          | Comparator | Pending |
+| #  | File                                                        | Concept               | Status  |
+|----|-------------------------------------------------------------|-----------------------|---------|
+| 01 | [Ex01FilterByAmount](week1/Ex01FilterByAmount.java)         | Predicate             | Done    |
+| 02 | [Ex02StatementLine](week1/Ex02StatementLine.java)           | Function              | Done    |
+| 03 | [Ex03SortedTransactions](week1/Ex03SortedTransactions.java) | Comparator            | Done    |
+| 04 | Supplier and Consumer                                       | Supplier and Consumer | Pending |
