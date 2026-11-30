@@ -43,7 +43,7 @@ public class Ex02StatementLine {
                 .toList();
 
         // Expected for 01 (debit): 2026-11-24 | Pharmacy | -R$ 154,00
-        // Expected for 02 (credit): 2026-02-23 | Pharmacy | R$ 301,42
+        // Expected for 03 (credit): 2026-02-23 | Pharmacy | R$ 301,42
         for (String line : statementLines) {
             System.out.println(line);
         }

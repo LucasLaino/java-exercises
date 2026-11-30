@@ -47,12 +47,12 @@ public class Ex01FilterByAmount {
                 .filter(aboveLimit.negate())
                 .toList();
 
-        System.out.println("Total transactions: " + transactions.size()); // 20
-        printResult("Above limit", aboveLimitTransactions); // 6
-        printResult("Only credit",  creditTransactions); // 10
-        printResult("Credit and above limit", creditTransactionsAboveLimit); // 3
-        printResult("Credit or above limit", creditOrTransactionsAboveLimit); // 13
-        printResult("Transactions at or below limit", transactionsAtOrBelowLimit); // 14
+        System.out.println("Total transactions: " + transactions.size()); // 24
+        printResult("Above limit", aboveLimitTransactions); // 8
+        printResult("Only credit",  creditTransactions); // 12
+        printResult("Credit and above limit", creditTransactionsAboveLimit); // 5
+        printResult("Credit or above limit", creditOrTransactionsAboveLimit); // 15
+        printResult("Transactions at or below limit", transactionsAtOrBelowLimit); // 16
     }
 
     /**
