@@ -59,7 +59,7 @@ functional programming, and it is being constantly updated. All code is document
 |-------------------------------------------------------------------|-----------------------------------------------------------------------|
 | [Predicate](functional-interfaces/predicate-interface)            | test, and, or, negate, Predicate.not                                  |
 | [Function](functional-interfaces/function-interface)              | apply, andThen, compose, indentity                                    |
-| [Comparator](functional-interfaces/comparator-interfacae)         | Comparator.comparing, compare, thenComparing, Comparator.naturalOrder |
+| [Comparator](functional-interfaces/comparator-interface)          | Comparator.comparing, compare, thenComparing, Comparator.naturalOrder |
 
 ---
 
