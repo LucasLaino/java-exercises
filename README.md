@@ -55,10 +55,11 @@ functional programming, and it is being constantly updated. All code is document
 
 ### Functional interfaces
 
-| Interface                                                         | Main methods                           |
-|-------------------------------------------------------------------|----------------------------------------|
-| [Predicate](functional-interfaces/predicate-interface)            | test, and, or, negate, Predicate.not   |
-| [Function](functional-interfaces/function-interface)              | apply, andThen, compose, indentity     |
+| Interface                                                         | Main methods                                                          |
+|-------------------------------------------------------------------|-----------------------------------------------------------------------|
+| [Predicate](functional-interfaces/predicate-interface)            | test, and, or, negate, Predicate.not                                  |
+| [Function](functional-interfaces/function-interface)              | apply, andThen, compose, indentity                                    |
+| [Comparator](functional-interfaces/comparator-interfacae)         | Comparator.comparing, compare, thenComparing, Comparator.naturalOrder |
 
 ---
 
