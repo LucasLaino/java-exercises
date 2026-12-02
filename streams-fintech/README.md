@@ -16,4 +16,4 @@ Functional programming exercises on a small fintech domain.
 | 02 | [Ex02StatementLine](week1/Ex02StatementLine.java)           | Function              | Done    |
 | 03 | [Ex03SortedTransactions](week1/Ex03SortedTransactions.java) | Comparator            | Done    |
 | 04 | [Ex04SupplierConsumer](week1/Ex04SupplierConsumer.java)     | Supplier and Consumer | Done    |
-| 05 | UnaryOperator                                               | UnaryOperator         | Pending |
+| 05 | [Ex05NormalizeCategory](week1/Ex05NormalizeCategory.java)   | UnaryOperator         | Pending |
