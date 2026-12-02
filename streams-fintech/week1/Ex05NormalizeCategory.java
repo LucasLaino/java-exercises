@@ -13,7 +13,7 @@ import java.util.function.UnaryOperator;
  * Demonstrates {@link java.util.function.UnaryOperator} applied to a list of
  * category names with {@code List.replaceAll}.
  */
-public class Ex05UnaryOperator {
+public class Ex05NormalizeCategory {
 
     /**
      * Extracts the category names of the sample transactions into a mutable list,
