@@ -22,8 +22,8 @@ public class Ex04SupplierConsumer {
         Supplier<List<Transaction>> transactionsSupplier = TransactionFactory::create;
 
         // Prints the transactions in the format id | date | value
-        Consumer<Transaction> printTransaction = transaction -> System.out.println(transaction.id() + " | " +
-                transaction.date() + " | " + transaction.value());
+        Consumer<Transaction> printTransaction = t -> System.out.println(t.id() + " | " +
+                t.date() + " | " + t.value());
 
         /*
         First two lines:
