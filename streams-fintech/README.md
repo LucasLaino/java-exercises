@@ -18,4 +18,4 @@ Functional programming exercises on a small fintech domain.
 | 04 | [Ex04SupplierConsumer](week1/Ex04SupplierConsumer.java)     | Supplier and Consumer | Done    |
 | 05 | [Ex05NormalizeCategory](week1/Ex05NormalizeCategory.java)   | UnaryOperator         | Done    |
 | 06 | [Ex06BigDecimalFee](week1/Ex06BigDecimalFee.java)           | BiFunction            | Done    |
-| 07 | BinaryOperator                                              | BinaryOperator        | Pending |
+| 07 | [Ex07BinaryOperator](week1/Ex07BinaryOperator.java)         | BinaryOperator        | Done    |
