@@ -51,6 +51,7 @@ functional programming, and it is being constantly updated. All code is document
 | [java-currency-formatter](hackerrank/java-currency-formatter)              | NumberFormat, Locale, currency formatting               |
 | [java-strings-introduction](hackerrank/java-strings-introduction)          | String length, comparteTo, substring                    |
 | [simple-array-sum](hackerrank/simple-array-sum)                            | List, for-each, BufferedReader, input validation        |
+| [java-string-reverse](hackerrank/java-string-reverse)                      | try-with-resources, ternary operator                    |
 
 
 ### Functional interfaces
