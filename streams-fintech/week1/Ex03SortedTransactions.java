@@ -22,8 +22,8 @@ public class Ex03SortedTransactions {
     public static void main(String[] args) {
         List<Transaction> transactions = TransactionFactory.create();
 
-        Function<Transaction, BigDecimal> transactionValue = t -> t.value();
-        Function<Transaction, LocalDate> transactionDate = t -> t.date();
+        Function<Transaction, BigDecimal> transactionValue = Transaction::value;
+        Function<Transaction, LocalDate> transactionDate = Transaction::date;
 
         Comparator<Transaction> byDateThenValueDescending = Comparator.comparing(transactionDate).thenComparing(transactionValue).reversed();
 
