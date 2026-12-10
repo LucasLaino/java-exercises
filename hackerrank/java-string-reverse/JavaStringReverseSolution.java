@@ -10,8 +10,8 @@ public class JavaStringReverseSolution {
 
     public static void main(String[] args) {
 
-        try (Scanner scan = new Scanner(System.in)) {
-            String word = scan.nextLine();
+        try (Scanner sc = new Scanner(System.in)) {
+            String word = sc.nextLine();
             StringBuilder wordReversed = new StringBuilder(word).reverse();
 
             String answer = word.contentEquals(wordReversed) ? "Yes" : "No";
