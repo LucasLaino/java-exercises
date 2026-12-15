@@ -19,3 +19,6 @@ Functional programming exercises on a small fintech domain.
 | 05 | [Ex05NormalizeCategory](week1/Ex05NormalizeCategory.java)   | UnaryOperator         | Done    |
 | 06 | [Ex06BigDecimalFee](week1/Ex06BigDecimalFee.java)           | BiFunction            | Done    |
 | 07 | [Ex07BinaryOperator](week1/Ex07BinaryOperator.java)         | BinaryOperator        | Done    |
+| 09 | [Ex09TotalValueByType](week2/Ex09TotalValueByType.java)     | reduce                | Done    |
+
+`Ex08 consists in refactoring Ex01 to 07 with method reference where is possible.`
