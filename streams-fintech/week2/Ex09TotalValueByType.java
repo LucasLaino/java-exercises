@@ -31,7 +31,7 @@ public class Ex09TotalValueByType {
     private static final BinaryOperator<BigDecimal> SUM = BigDecimal::add;
 
     /**
-     * Prints the sum of debit transactions with '-' signal and credit transactions on separate lines.
+     * Prints the total of debit transactions, as a negative value, and the total of credit transactions on separate lines.
      *
      * @param args not used
      */
@@ -44,10 +44,10 @@ public class Ex09TotalValueByType {
     }
 
     /**
-     * Sums the values of the transactions selected by the given predicate, credit or debit.
+     * Sums the values of the transactions selected by the given predicate, counting debits as negative values.
      *
-     * @param ruleOfType the type of transaction
-     * @return the sum of transaction values filtered by type
+     * @param ruleOfType Predicate that filter witch transactions are included in the sum
+     * @return the sum of transactions by type, or zero if no transactions are filtered
      */
     private static BigDecimal totalValueByType(Predicate<Transaction> ruleOfType) {
         return TRANSACTIONS.stream().filter(ruleOfType).map(VALUE_WITH_SIGNAL).reduce(BigDecimal.ZERO, SUM);
