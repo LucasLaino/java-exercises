@@ -20,10 +20,10 @@ public class TransactionFactory {
     public static List<Transaction> create() {
         return List.of(
             new Transaction("01", "C6 account", "Pharmacy", new BigDecimal("154.00"),
-                    LocalDate.of(2026, 11, 24), TransactionType.DEBIT),
+                    LocalDate.of(2026, 11, 20), TransactionType.DEBIT),
 
                 new Transaction("02", "NuBank account", "Groceries", new BigDecimal("1234.31"),
-                LocalDate.of(2026, 11, 24), TransactionType.DEBIT),
+                LocalDate.of(2026, 10, 20), TransactionType.DEBIT),
 
                 new Transaction("03", "XP account", "Clothes", new BigDecimal("301.42"),
                         LocalDate.of(2026, 2, 23), TransactionType.CREDIT),
