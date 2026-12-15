@@ -23,7 +23,7 @@ public class Ex09TotalValueByType {
     private static final Predicate<Transaction> IS_DEBIT = t -> t.type() == TransactionType.DEBIT;
     private static final Predicate<Transaction> IS_CREDIT = t -> t.type() == TransactionType.CREDIT;
 
-    private static final Function<Transaction, BigDecimal> VALUE_WITH_SIGNAL = t -> {
+    private static final Function<Transaction, BigDecimal> SIGNED_VALUE = t -> {
         if (IS_DEBIT.test(t)) { return t.value().negate(); }
         return t.value();
     };
@@ -50,6 +50,6 @@ public class Ex09TotalValueByType {
      * @return the sum of transactions by type, or zero if no transactions are filtered
      */
     private static BigDecimal totalValueByType(Predicate<Transaction> ruleOfType) {
-        return TRANSACTIONS.stream().filter(ruleOfType).map(VALUE_WITH_SIGNAL).reduce(BigDecimal.ZERO, SUM);
+        return TRANSACTIONS.stream().filter(ruleOfType).map(SIGNED_VALUE).reduce(BigDecimal.ZERO, SUM);
     }
 }
